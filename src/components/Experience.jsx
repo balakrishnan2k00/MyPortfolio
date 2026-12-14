@@ -5,11 +5,11 @@ import { Reveal } from './Reveal'
 
 export function Experience() {
   return (
-    <section className="section" aria-labelledby="experience-title">
+    <section className="section" aria-labelledby="experience-heading">
       <SectionHeading
         id="experience"
         title="Experience"
-        subtitle="Enterprise delivery for financial services and cloud platforms."
+        subtitle="Enterprise delivery for global banking and regulatory reporting platforms."
       />
 
       {experience.map((job, i) => (

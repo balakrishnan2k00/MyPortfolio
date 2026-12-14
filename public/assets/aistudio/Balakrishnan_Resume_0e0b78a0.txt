@@ -1,0 +1,112 @@
+BALAKRISHNAN A
+Phone: +91 - 9550012735
+Email: balakrishnan2k00@gmail.com
+
+
+PROFESSIONAL  SUMMARY
+--------------------- 
+Full-stack .Net developer with 4+ years of hands-on experience building and modernizing legacy ASP.NET and IIS-hosted applications into React.js and .NET Core architectures for a global banking client in the regulatory reporting domain. Comfortable delivering features end to end across ASPX and React front-ends, C#/.NET services, and SQL Server data layers, with additional experience in application security remediation, Git-based CI/CD adoption, and automating manual reporting and data-integration processes. Known for owning modules independently, debugging complex legacy systems, and working closely with QA, production support, and upstream data teams in Agile delivery.
+Possess hands-on experience in Generative AI and Python, with a strong interest in exploring and implementing emerging technologies. Quick to adapt, eager to learn, and committed to continuously upgrading technical skills in alignment with business needs and organizational goals.
+
+
+CORE COMPETENCIES
+-----------------
+- Full-Stack Application Development
+- Reporting Automation
+- Requirement Analysis
+- Production Support
+- Performance Optimization
+- Cross-Team Collaboration
+
+TECHNICAL SKILLS
+----------------
+Languages: C#, JavaScript, SQL, HTML5, CSS3
+Backend: .NET 8 / .NET Core, Web API, LINQ, EF Core, Dapper, ADO.NET
+Frontend: React.js (Hooks, Context API, React Query)
+Architecture: RESTful API Design, Microservices, SOLID
+Cloud (Azure): Azure Functions, App Services, Key Vault, Service Bus, Application Insights
+Databases: SQL Server (T-SQL, stored procedures)
+DevOps: Azure DevOps, Git/GitHub, CI/CD Pipelines, Docker
+Testing: xUnit, NUnit, Postman
+Security: OAuth 2.0, JWT
+Practices: Agile/Scrum, JIRA
+
+
+WORK EXPERIENCE
+---------------
+Hexaware Technologies Limited | Software Engineer - Full-Stack .NET Developer | Jun 2022 - Present
+Client: Royal Bank of Canada (RBC) | Regulatory Reporting
+
+- Developed full-stack features across ASP.NET Web Forms, .NET Core, React.js, and SQL Server for regulatory reporting applications, owning modules independently from requirement analysis through production release.
+
+- Supported modernization of legacy IIS-hosted ASP.NET applications by migrating reporting schedules and UI modules into a React.js and .NET Core architecture, improving maintainability and aligning with the target technology stack.
+
+- Drove application security remediation across legacy platforms, triaging and resolving SAST, DAST, SCA, and code-quality findings from Snyk, SonarQube, and internal scanning tools tracked through a Tableau risk dashboard.
+
+- Introduced Git-based CI/CD pipelines and migrated application service accounts to non-interactive IDs across multiple servers, improving release consistency and compliance posture.
+
+- Automated recurring reporting and upstream data-integration processes using C#/.NET, Python, and SQL Server, replacing manually supplied client files with scheduled, validated data flows.
+
+- Worked closely with QA, production support, and upstream data teams, providing ongoing production support and defect resolution across legacy and modernized applications.
+
+Highlight:
+- Reduced recurring report preparation from several hours of manual effort to under 40 minutes by automating Tableau dashboard extraction and report generation.
+- Eliminated a recurring manual client file handover by building automated upstream data-integration routines in .NET Core and SQL Server.
+
+
+PROJECTS
+--------
+1. FR Y-14 Regulatory Reporting Platform | Jun 2025 - Feb 2026
+   Enterprise regulatory reporting platform
+
+- Contributed to a new reporting platform supporting FR Y-14A, 14M, and 14Q schedules, developing React.js components integrated with backend REST APIs.
+- Worked within a containerized, multi-stack environment spanning .NET Core services, Python FastAPI components, and Docker-based builds.
+- Collaborated with business, QA, and engineering teams to deliver reporting views in an Agile delivery model.
+
+Technologies: React.js, JavaScript, .NET Core, C#, REST APIs, Docker, SQL Server, Git
+
+
+2. Security Remediation & DevOps Enablement | Sep 2024 - Mar 2025
+   Security hardening and pipeline modernization for legacy platforms
+
+- Led end-to-end remediation of SAST, DAST, and SCA vulnerabilities across long-lived legacy applications, prioritizing findings from Snyk, SonarQube, and DAST scans surfaced through a Tableau risk dashboard.
+- Introduced Git-based CI/CD pipelines, replacing manual deployment practices and improving release traceability and repeatability.
+- Migrated application and server service accounts to non-interactive IDs across multiple environments, closing a standing compliance gap.
+- Coordinated remediation with infrastructure, QA, and production support teams, using AI-assisted code analysis to accelerate triage across a large legacy codebase.
+
+Technologies: .NET Core, C#, SQL Server, IIS, Git, CI/CD, Snyk, SonarQube, SAST/DAST, Active Directory, Tableau
+
+
+3. Sensitivity Analysis (SA) Automation | Jun 2024 - Feb 2025
+   Macro-projection data capture and processing application
+
+- Built ASP.NET web modules enabling business users to upload and submit macro-projection sensitivity data, replacing an offline submission process.
+- Designed the supporting SQL Server schema and stored procedures governing data ingestion, validation, and downstream processing.
+- Handled end-to-end delivery including requirement discussions, development, QA coordination, and production deployment on IIS.
+
+Technologies: C#, ASP.NET, ADO.NET, SQL Server, T-SQL, IIS, Agile
+
+
+4. Tableau Dashboard Report Automation | Mar 2024 - Aug 2024
+   Automated dashboard-to-report generation and distribution
+
+- Built an automated reporting framework using C#/.NET and Python that extracted Tableau dashboard images and generated formatted PowerPoint reports, removing a fully manual preparation process.
+- Implemented scheduled generation and stakeholder distribution with audit logging, failure notifications, and error recovery.
+- Delivered the solution as a two-person team through to production, designed for reuse across other dashboards.
+
+Technologies: C#, .NET, Python, Tableau, SQL Server, Outlook Integration, PowerPoint Automation
+
+
+EDUCATION
+---------
+May 2022
+B.Tech - Computer Science
+Anurag Group of Institutions, 
+Hyderabad
+
+CERTIFICATIONS
+--------------
+- Claude Certified Developer Foundations - 2026
+- Oracle Cloud Infrastructure Architect Professional - 2025
+- Microsoft Certified: Azure Developer Associate - 2024
+- Qlik Sense Business Analyst Qualification - 2023

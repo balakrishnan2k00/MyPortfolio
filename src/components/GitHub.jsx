@@ -43,6 +43,7 @@ export function GitHub() {
               className="github-avatar"
               width={88}
               height={88}
+              referrerPolicy="no-referrer"
             />
             <h3>{user.name ?? user.login}</h3>
             <p className="github-bio">{user.bio}</p>

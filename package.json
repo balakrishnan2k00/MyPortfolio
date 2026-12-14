@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://balakrishnan2k00.github.io/Portfolio",
+  "homepage": "https://balakrishnan2k00.github.io/MyPortfolio",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
     "build": "vite build",

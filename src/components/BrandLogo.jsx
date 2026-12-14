@@ -6,48 +6,55 @@ export function BrandLogo({ className = '' }) {
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <defs>
-        <linearGradient id="brand-gloss-fill" x1="20" y1="2" x2="20" y2="38" gradientUnits="userSpaceOnUse">
-          <stop className="brand-logo__fill-top" offset="0%" />
-          <stop className="brand-logo__fill-mid" offset="48%" />
-          <stop className="brand-logo__fill-bottom" offset="100%" />
-        </linearGradient>
-        <linearGradient id="brand-gloss-shine" x1="20" y1="6" x2="20" y2="22" gradientUnits="userSpaceOnUse">
-          <stop className="brand-logo__shine-a" offset="0%" />
-          <stop className="brand-logo__shine-b" offset="100%" />
-        </linearGradient>
-      </defs>
-
-      <rect
-        className="brand-logo__bg"
-        width="40"
-        height="40"
-        rx="11"
-        fill="url(#brand-gloss-fill)"
-      />
-      <rect
-        className="brand-logo__rim"
-        x="1"
-        y="1"
-        width="38"
-        height="38"
-        rx="10"
+      <circle
+        className="brand-logo__track"
+        cx="20"
+        cy="20"
+        r="14.5"
         fill="none"
-        strokeWidth="1"
+        strokeWidth="1.5"
       />
-      <ellipse cx="20" cy="11" rx="13" ry="7" fill="url(#brand-gloss-shine)" />
-      <text
-        className="brand-logo__text"
-        x="20"
-        y="27"
-        textAnchor="middle"
-        fontFamily="'DM Sans', system-ui, sans-serif"
-        fontSize="16"
-        fontWeight="800"
-        letterSpacing="-0.04em"
-      >
-        BA
-      </text>
+      <g className="brand-logo__orbit-outer">
+        <path
+          className="brand-logo__arc-primary"
+          d="M20 5.5A14.5 14.5 0 0 1 34.5 20"
+          fill="none"
+          strokeWidth="2.6"
+          strokeLinecap="round"
+        />
+        <path
+          className="brand-logo__arc-primary"
+          d="M20 34.5A14.5 14.5 0 0 1 5.5 20"
+          fill="none"
+          strokeWidth="2.6"
+          strokeLinecap="round"
+        />
+      </g>
+      <g className="brand-logo__orbit-inner">
+        <path
+          className="brand-logo__arc-secondary"
+          d="M11.5 15.2A9.5 9.5 0 0 1 24.8 11.5"
+          fill="none"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+        <path
+          className="brand-logo__arc-secondary"
+          d="M28.5 24.8A9.5 9.5 0 0 1 15.2 28.5"
+          fill="none"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+      </g>
+      <rect
+        className="brand-logo__core"
+        x="16.5"
+        y="16.5"
+        width="7"
+        height="7"
+        rx="2"
+        transform="rotate(45 20 20)"
+      />
     </svg>
   )
 }

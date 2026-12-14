@@ -1,39 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="BA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Balakrishnan A">
   <defs>
-    <linearGradient id="tab-gloss-fill" x1="16" y1="2" x2="16" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#d4e887" />
-      <stop offset="45%" stop-color="#8fb33a" />
-      <stop offset="100%" stop-color="#5a7a24" />
+    <linearGradient id="bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
     </linearGradient>
-    <linearGradient id="tab-gloss-shine" x1="16" y1="5" x2="16" y2="16" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    <linearGradient id="accent" x1="6" y1="8" x2="26" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#2563eb" />
     </linearGradient>
-    <filter id="tab-shadow" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-color="#3d5218" flood-opacity="0.45" />
-    </filter>
   </defs>
-  <rect width="32" height="32" rx="8" fill="url(#tab-gloss-fill)" filter="url(#tab-shadow)" />
-  <rect
-    x="1"
-    y="1"
-    width="30"
-    height="30"
-    rx="7"
+  <rect width="32" height="32" rx="8" fill="url(#bg)" />
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" fill="none" stroke="#334155" stroke-width="1" />
+  <path
+    d="M11.5 10.5L6.5 16l5 5.5"
     fill="none"
-    stroke="#ffffff"
-    stroke-opacity="0.35"
-    stroke-width="0.75"
+    stroke="url(#accent)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
   />
-  <ellipse cx="16" cy="9" rx="10" ry="5.5" fill="url(#tab-gloss-shine)" />
-  <text
-    x="16"
-    y="22"
-    text-anchor="middle"
-    font-family="system-ui, sans-serif"
-    font-size="13"
-    font-weight="800"
-    letter-spacing="-0.04em"
-    fill="#0f1a12"
-  >BA</text>
+  <path
+    d="M20.5 10.5L25.5 16l-5 5.5"
+    fill="none"
+    stroke="url(#accent)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M17.8 9.2l-3.6 13.6"
+    fill="none"
+    stroke="#f59e0b"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
 </svg>
